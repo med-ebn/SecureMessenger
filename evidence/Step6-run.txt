@@ -1,0 +1,32 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< edu.setif.ac:secure-messenger >--------------------
+[INFO] Building secure-messenger 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ secure-messenger ---
+[INFO] Deleting /workspace/scratch/c88e4e5d6391/Messenger/target
+[INFO] 
+[INFO] >>> javafx:0.0.8:run (default-cli) > process-classes @ secure-messenger >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ secure-messenger ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ secure-messenger ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 12 source files with javac [debug target 17] to target/classes
+[WARNING] system modules path not set in conjunction with -source 17
+[INFO] 
+[INFO] <<< javafx:0.0.8:run (default-cli) < process-classes @ secure-messenger <<<
+[INFO] 
+[INFO] 
+[INFO] --- javafx:0.0.8:run (default-cli) @ secure-messenger ---
+Secure Messenger | 440 x 860 | min 400 x 780 | resizable=true | showing=true
+Selected: Caesar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.882 s
+[INFO] Finished at: 2026-12-21T20:06:17+01:00
+[INFO] ------------------------------------------------------------------------

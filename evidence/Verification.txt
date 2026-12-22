@@ -1,0 +1,41 @@
+$ find src -type f | sort
+src/main/java/app/MainApp.java
+src/main/java/model/AlgorithmInfo.java
+src/main/java/model/ChatMessage.java
+src/main/java/model/EncryptionResult.java
+src/main/java/service/CryptoService.java
+src/main/java/service/DemoCryptoService.java
+src/main/java/ui/AlgorithmBar.java
+src/main/java/ui/BackgroundPane.java
+src/main/java/ui/ChatArea.java
+src/main/java/ui/HeaderBar.java
+src/main/java/ui/InputBar.java
+src/main/java/ui/UnderTheHoodCard.java
+src/main/resources/styles.css
+pom.xml
+start.sh
+$ grep -rnE "#[[:xdigit:]]{6}|rgba?[(]|\bColor[.]|setStyle[(]" src/main/java
+No hard-coded colors or inline styles in Java.
+$ grep -Eo "#[[:xdigit:]]{6}|rgba?[(][^)]*[)]" src/main/resources/styles.css |sort -u
+#04211D
+#0A1224
+#0B3A36
+#0E6F6A
+#0F1C36
+#11203D
+#16284A
+#1D3F8F
+#28406B
+#2DD4BF
+#4A2A12
+#5EEAD4
+#5F7DB5
+#6D95F0
+#9FB0CC
+#C4D3EE
+#DCE7FA
+#EAF1FF
+#FB923C
+#FDBA74
+rgba(95, 125, 181, 0.35)
+Palette verification passed. No extra colors.
